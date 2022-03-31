@@ -15,7 +15,7 @@ Para empezar debemos de entender que [GITHUB](https://github.com/) es una plataf
 El siguiente diagrama nos muestra los pasos para documentar en la sección de Wiki:
 1. Registrarse en la plataforma
 2. Crear un repositorio, el cual va a tener tu proyecto.
-3. En el repositorio, te vas a la sección que dice Wiki (arriba)
+3. En el repositorio, seleccionar la sección que dice Wiki (arriba)
 4. Crear tu documento en Wiki y seleccionar en que formato lo vas a escribir; por ejemplo, este documento esta escrito en formato Markdown
 
 Diagrama
