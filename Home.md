@@ -18,7 +18,8 @@ El siguiente diagrama nos muestra los pasos para documentar en la sección de Wi
 3. En el repositorio, seleccionar la sección que dice Wiki (arriba)
 4. Crear tu documento en Wiki y seleccionar en que formato lo vas a escribir; por ejemplo, este documento esta escrito en formato Markdown
 
-Diagrama
+Diagrama 1.
+
 
 
 
