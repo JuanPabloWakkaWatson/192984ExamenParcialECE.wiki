@@ -19,6 +19,7 @@ El siguiente diagrama nos muestra los pasos para documentar en la sección de Wi
 3. En el repositorio, selecciona la sección que dice Wiki (arriba)
 4. Crea tu documento en Wiki y selecciona en que formato lo vas a escribir; por ejemplo, este documento está escrito en formato Markdown.
 
+![Diagrama 1  Empezar a documentar en GITHUB](https://user-images.githubusercontent.com/90298176/160977015-38b6b3be-e9a5-4ee9-8f5a-b3535c57bb87.png)
 
 
 Diagrama 1. Proceso para la creación de una sección Wiki en Github
